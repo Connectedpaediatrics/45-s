@@ -8,3 +8,5 @@ Version 3.5: optional AI marker suggestions using MediaPipe 0.10.21. Internet re
 Version 3.7: automatic local face landmark suggestion on newly loaded hold photos; verify chin and upper forehead. Swap endpoints if reversed. Levelled captures use image horizontal; imported images need reference.
 
 Version 3.8: Camera photos default to grid horizontal; unverified captures are labelled and allow manual correction. Imported photos retain manual reference.
+
+Version 3.9: removed countdown timer; clinician confirms sustained hold. Camera images always use image horizontal; imported images retain manual reference.
