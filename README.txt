@@ -1,2 +1,2 @@
-Connected Reporting 45s v2.0
-Upload all six files to the existing GitHub Pages repository root. Use HTTPS. Reopen after deployment. Photo-only workflow, local session processing. Export JSON before closing. Version 1 JSON is not supported. Use a fixed camera and visible vertical reference. Guide lines are image-relative, not a physical level. Prototype; clinical accuracy and device compatibility require testing. Never upload patient assessments to GitHub.
+Connected Reporting 45s v2.2
+Upload all seven files directly to the repository root, replacing existing files. The supplied logo is included in the header and print report; app icons use its symbol. Photo-only workflow. Export JSON before closing. Clinical and device validation remain outstanding.
