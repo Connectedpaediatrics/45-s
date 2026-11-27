@@ -13,4 +13,4 @@ Version 3.9: removed countdown timer; clinician confirms sustained hold. Camera 
 
 Version 3.9.2: separate clinician and parent PDF generation, non-navigating export, explicit download/share links, and parent-friendly explanations. Assessment and photographs remain in memory while exporting; save JSON before closing or refreshing.
 
-Version 3.9.3: Direct PDF download; no share menu.
+Version 3.9.4: Clinical notes update without rebuilding the report preview. Direct PDF download; no share menu.
