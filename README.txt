@@ -10,3 +10,5 @@ Version 3.7: automatic local face landmark suggestion on newly loaded hold photo
 Version 3.8: Camera photos default to grid horizontal; unverified captures are labelled and allow manual correction. Imported photos retain manual reference.
 
 Version 3.9: removed countdown timer; clinician confirms sustained hold. Camera images always use image horizontal; imported images retain manual reference.
+
+Version 3.9.2: separate clinician and parent PDF generation, non-navigating export, explicit download/share links, and parent-friendly explanations. Assessment and photographs remain in memory while exporting; save JSON before closing or refreshing.
